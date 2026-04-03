@@ -108,3 +108,12 @@ src/
 ## 📊 Sample Data
 
 70+ transactions spanning Jan–Jun 2025 across categories: Salary, Freelance, Food & Dining, Transportation, Shopping, Entertainment, Health & Fitness, Bills & Utilities, Travel, Education, Investment.
+
+## 🛠 Technical Decisions and Trade-offs
+
+- **Framework**: Chose **React 19** with **Vite** for a fast development experience and modern features like improved hydration and smaller bundle sizes.
+- **State Management**: Opted for **React Context API with `useReducer`** instead of heavier libraries like Redux. This was a trade-off for simplicity and lower bundle size, given that the application state is manageable within a single context.
+- **Styling**: Used **Vanilla CSS with CSS Variables** and a custom **8px grid system**. This allows for maximum control over aesthetics, easy theme switching (dark/light mode), and lightweight styling without the overhead of Tailwind or CSS-in-JS.
+- **Data Visualization**: Integrated **Recharts** for its declarative nature and seamless integration with React, providing responsive and interactive charts.
+- **Persistence**: Implemented **LocalStorage persistence** for the application state (transactions, filters, theme) to ensure a consistent user experience across sessions.
+- **Accessibility**: Focused on **semantic HTML5** and **reduced-motion** support for animations.
